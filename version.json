@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apk": "SketchSteps.apk",
-  "notes": "Steps follow a clear order; custom photo fixed."
+  "notes": "Next/Previous send the step directly; the first step sends when ready; Settings menu added."
 }
