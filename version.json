@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "2.17",
+  "versionCode": 29,
+  "versionName": "2.18",
   "apk": "SketchSteps.apk",
-  "notes": "Photo gallery opens directly with recent photos, no search bar."
+  "notes": "Smaller buttons, Sketch Steps title on top, no description, photo list scrolls."
 }
