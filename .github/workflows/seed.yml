@@ -1,0 +1,33 @@
+name: Seed
+on:
+  push:
+    paths:
+      - '.github/workflows/seed.yml'
+permissions:
+  contents: write
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch APK
+        run: |
+          curl -sSL -H "Cache-Control: no-cache" "https://sketch-steps-apk-0zlb85-preview.freebuff.site/SketchSteps.apk?run=${GITHUB_RUN_ID}" -o SketchSteps.apk
+          sha256sum SketchSteps.apk
+      - name: Write version.json
+        run: |
+          cat > version.json <<'JSON'
+          {
+            "versionCode": 26,
+            "versionName": "2.15",
+            "apk": "SketchSteps.apk",
+            "notes": "Custom screen is simpler: no ready-made pictures, no save buttons. Sliders sit under their labels. The Connect Bluetooth button fits its text."
+          }
+          JSON
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add SketchSteps.apk version.json
+          git commit -m "Publish 2.15 (26)"
+          git push
