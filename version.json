@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
+  "versionCode": 20,
+  "versionName": "2.9",
   "apk": "SketchSteps.apk",
-  "notes": "More steps (12 by default, up to 20), a final complete drawing step, and a colored last step (Original or Cartoon)."
+  "notes": "Line detail slider goes up to 200 for finer lines and more small parts."
 }
