@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.11",
+  "versionCode": 23,
+  "versionName": "2.12",
   "apk": "SketchSteps.apk",
-  "notes": "At high detail, more lines in dark areas (dark jacket on dark seat) so the drawing is complete."
+  "notes": "Next and Prev send only the new part of the drawing to the projector, like the official app. Faster updates."
 }
