@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "2.10",
   "apk": "SketchSteps.apk",
-  "notes": "Line detail slider goes up to 200 for finer lines and more small parts."
+  "notes": "Smoother, unbroken lines; last step is now a colored drawing (Colored or Cartoon), not the raw photo."
 }
