@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.13",
+  "versionCode": 25,
+  "versionName": "2.14",
   "apk": "SketchSteps.apk",
-  "notes": "Landscape app. Start screen with three big buttons: Custom, Online, Settings."
+  "notes": "Compact screen: preview in the centre, sliders left and right. Sliders update the step you are on, without going back to the start."
 }
