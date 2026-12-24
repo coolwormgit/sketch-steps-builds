@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "apk": "SketchSteps.apk",
-  "notes": "Cleaner line art from photos: clean lines and no specks (XDoG)."
+  "notes": "More line detail from photos: keeps faces, eyes and small parts."
 }
