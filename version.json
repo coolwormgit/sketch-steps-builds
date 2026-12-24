@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.15",
+  "versionCode": 27,
+  "versionName": "2.16",
   "apk": "SketchSteps.apk",
-  "notes": "Custom screen is simpler: no ready-made pictures, no save buttons. Sliders sit under their labels. The Connect Bluetooth button fits its text."
+  "notes": "The pieces slider on the left now goes from 2 to 15 and updates the drawing in real time."
 }
