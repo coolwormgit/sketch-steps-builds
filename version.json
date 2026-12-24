@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apk": "SketchSteps.apk",
-  "notes": "Steps sent like the official app: red current step, black finished steps."
+  "notes": "Menu with Custom image and Online drawings (categories and search)."
 }
