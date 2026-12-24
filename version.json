@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apk": "SketchSteps.apk",
-  "notes": "Online drawings now show CC0 clipart drawings, not photos."
+  "notes": "Online drawings: tap now opens the drawing."
 }
