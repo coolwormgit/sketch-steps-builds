@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apk": "SketchSteps.apk",
-  "notes": "Fixes the update button. Adds an Open download page button."
+  "notes": "New ready-made library with 10 public-domain drawings."
 }
