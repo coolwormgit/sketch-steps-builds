@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apk": "SketchSteps.apk",
-  "notes": "Menu with Custom image and Online drawings (categories and search)."
+  "notes": "Online drawings now show CC0 clipart drawings, not photos."
 }
