@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "apk": "SketchSteps.apk",
-  "notes": "More line detail from photos: keeps faces, eyes and small parts."
+  "notes": "More steps (12 by default, up to 20), a final complete drawing step, and a colored last step (Original or Cartoon)."
 }
