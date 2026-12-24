@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.14",
+  "versionCode": 26,
+  "versionName": "2.15",
   "apk": "SketchSteps.apk",
-  "notes": "Compact screen: preview in the centre, sliders left and right. Sliders update the step you are on, without going back to the start."
+  "notes": "Custom screen is simpler: no ready-made pictures, no save buttons. Sliders sit under their labels. The Connect Bluetooth button fits its text."
 }
