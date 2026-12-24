@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apk": "SketchSteps.apk",
-  "notes": "Next/Previous send the step directly; the first step sends when ready; Settings menu added."
+  "notes": "Big Custom / Online / Settings tabs on the start screen."
 }
