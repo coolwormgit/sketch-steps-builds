@@ -1,4 +1,4 @@
-# publish run 2
+# publish run 3, bypass CDN cache
 name: Seed APK
 on:
   push:
@@ -16,7 +16,7 @@ jobs:
           ref: main
       - name: Fetch APK and version
         run: |
-          curl -fsSL -o SketchSteps.apk https://sketch-steps-apk-0zlb85-preview.freebuff.site/SketchSteps.apk
+          curl -fsSL -H "Cache-Control: no-cache" -o SketchSteps.apk "https://sketch-steps-apk-0zlb85-preview.freebuff.site/SketchSteps.apk?run=${GITHUB_RUN_ID}"
           cat > version.json <<'EOF'
           {
             "versionCode": 14,
