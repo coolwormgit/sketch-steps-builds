@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "2.10",
+  "versionCode": 22,
+  "versionName": "2.11",
   "apk": "SketchSteps.apk",
-  "notes": "Smoother, unbroken lines; last step is now a colored drawing (Colored or Cartoon), not the raw photo."
+  "notes": "At high detail, more lines in dark areas (dark jacket on dark seat) so the drawing is complete."
 }
