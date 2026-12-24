@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.18",
+  "versionCode": 30,
+  "versionName": "2.19",
   "apk": "SketchSteps.apk",
-  "notes": "Smaller buttons, Sketch Steps title on top, no description, photo list scrolls."
+  "notes": "Photo list shows 3 photos per row, bigger thumbnails, no Other files button, more space for photos."
 }
