@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apk": "SketchSteps.apk",
-  "notes": "Online drawings: tap now opens the drawing."
+  "notes": "Steps follow a clear order; custom photo fixed."
 }
