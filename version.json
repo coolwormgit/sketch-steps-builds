@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.12",
+  "versionCode": 24,
+  "versionName": "2.13",
   "apk": "SketchSteps.apk",
-  "notes": "Next and Prev send only the new part of the drawing to the projector, like the official app. Faster updates."
+  "notes": "Landscape app. Start screen with three big buttons: Custom, Online, Settings."
 }
