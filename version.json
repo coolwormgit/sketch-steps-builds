@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apk": "SketchSteps.apk",
-  "notes": "New ready-made library with 10 public-domain drawings."
+  "notes": "Steps sent like the official app: red current step, black finished steps."
 }
