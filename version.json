@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "2.16",
+  "versionCode": 28,
+  "versionName": "2.17",
   "apk": "SketchSteps.apk",
-  "notes": "The pieces slider on the left now goes from 2 to 15 and updates the drawing in real time."
+  "notes": "Photo gallery opens directly with recent photos, no search bar."
 }
